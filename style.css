@@ -1,0 +1,365 @@
+
+:root {
+    --emerald: #075B45;
+    --emerald-dark: #043F32;
+    --gold: #B89548;
+    --gold-light: #D8C28A;
+    --white: #FFFFFF;
+    --cream: #FBFAF5;
+    --text: #28352F;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--cream);
+    color: var(--text);
+    line-height: 1.8;
+}
+
+/* NAVIGATION */
+
+.navbar {
+    background: var(--emerald-dark);
+    color: var(--white);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 8%;
+}
+
+.brand {
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    color: var(--white);
+    text-decoration: none;
+    letter-spacing: 2px;
+}
+
+.brand span {
+    color: var(--gold-light);
+}
+
+.navbar nav {
+    display: flex;
+    gap: 25px;
+}
+
+.navbar nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    transition: color .3s;
+}
+
+.navbar nav a:hover {
+    color: var(--gold-light);
+}
+
+/* HERO */
+
+.hero {
+    min-height: 620px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: var(--emerald);
+}
+
+.hero-image {
+    min-height: 620px;
+    overflow: hidden;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 30%;
+}
+
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 50px;
+    color: var(--white);
+}
+
+.eyebrow {
+    color: var(--gold);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(36px, 5vw, 62px);
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+.hero h1 span {
+    color: var(--gold-light);
+}
+
+.gold-line {
+    width: 75px;
+    height: 2px;
+    background: var(--gold);
+    margin: 25px auto;
+}
+
+.wedding-date {
+    color: var(--gold-light);
+    font-size: 15px;
+    letter-spacing: 3px;
+    font-weight: 600;
+}
+
+.hero-message {
+    margin-top: 15px;
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+}
+
+.gold-button {
+    display: inline-block;
+    margin-top: 35px;
+    background: var(--gold);
+    color: var(--emerald-dark);
+    padding: 13px 27px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.gold-button:hover {
+    background: var(--white);
+}
+
+/* GENERAL SECTIONS */
+
+.section {
+    padding: 90px 10%;
+    text-align: center;
+}
+
+.section h2,
+.appreciation h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(27px, 4vw, 40px);
+    color: var(--emerald-dark);
+    font-weight: 500;
+}
+
+.section-intro {
+    margin: 10px auto 35px;
+    max-width: 600px;
+    color: #68736C;
+}
+
+/* APPRECIATION */
+
+.appreciation {
+    background: var(--white);
+    padding: 100px 15%;
+}
+
+.appreciation p:not(.eyebrow):not(.signature) {
+    max-width: 650px;
+    margin: 18px auto;
+    font-size: 15px;
+}
+
+.signature {
+    margin-top: 35px;
+    font-family: 'Parisienne', cursive;
+    font-size: 32px;
+    color: var(--gold);
+}
+
+.appreciation h3 {
+    color: var(--emerald);
+    font-family: 'Playfair Display', serif;
+    letter-spacing: 2px;
+}
+
+/* PHOTOGRAPHY */
+
+.photography {
+    background: var(--cream);
+}
+
+.photo-list {
+    max-width: 760px;
+    margin: 35px auto 0;
+    text-align: left;
+    columns: 2;
+    column-gap: 55px;
+    list-style-position: inside;
+}
+
+.photo-list li {
+    padding: 9px 5px;
+    border-bottom: 1px solid #E9E3D4;
+    break-inside: avoid;
+    font-size: 13px;
+}
+
+.photo-list li::marker,
+.programme-list li::marker {
+    color: var(--gold);
+    font-weight: 700;
+}
+
+/* RECEPTION */
+
+.reception {
+    background: var(--emerald);
+    color: var(--white);
+}
+
+.reception h2 {
+    color: var(--white);
+}
+
+.reception-subtitle {
+    color: var(--gold-light);
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    letter-spacing: 2px;
+    margin-top: 10px;
+}
+
+.programme-list {
+    max-width: 700px;
+    margin: 35px auto 0;
+    text-align: left;
+    list-style-position: inside;
+}
+
+.programme-list li {
+    padding: 11px 15px;
+    border-bottom: 1px solid rgba(255,255,255,.15);
+    font-size: 14px;
+}
+
+/* FOOTER */
+
+footer {
+    background: var(--emerald-dark);
+    color: var(--white);
+    text-align: center;
+    padding: 55px 20px;
+}
+
+.footer-decoration {
+    color: var(--gold);
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+footer h2 {
+    font-family: 'Playfair Display', serif;
+    letter-spacing: 3px;
+    font-weight: 500;
+}
+
+footer > p:first-of-type {
+    color: var(--gold-light);
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-top: 10px;
+}
+
+.footer-message {
+    margin-top: 20px;
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+}
+
+.copyright {
+    margin-top: 25px;
+    font-size: 11px;
+    opacity: .65;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+        padding: 18px 12px;
+    }
+
+    .navbar nav {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px 18px;
+    }
+
+    .navbar nav a {
+        font-size: 11px;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-image {
+        min-height: 440px;
+        max-height: 520px;
+    }
+
+    .hero-content {
+        min-height: 390px;
+        padding: 45px 20px;
+    }
+
+    .section {
+        padding: 70px 7%;
+    }
+
+    .appreciation {
+        padding: 75px 8%;
+    }
+
+    .photo-list {
+        columns: 1;
+    }
+
+    .programme-list li,
+    .photo-list li {
+        font-size: 13px;
+    }
+}
+
+/* PRINT */
+
+@media print {
+    .navbar nav,
+    .gold-button {
+        display: none;
+    }
+
+    body {
+        background: white;
+    }
+
+    .section {
+        break-inside: avoid;
+    }
+}
